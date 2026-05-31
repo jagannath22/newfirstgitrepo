@@ -1,0 +1,2 @@
+# newfirstgitrepo
+trying to create
